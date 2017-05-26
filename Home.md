@@ -4,7 +4,7 @@ O mapeador foi desenvolvido para pegar as tabelas do banco e transformar em clas
 
 Passos rápidos .
 
-1- Informa qual suas conexões com o banco 
-2 - logar
-3 - Escolher a tabela e gerar o get e set
-4 - copiar e colar
+* 1- Informa qual suas conexões com o banco 
+* 2 - logar
+* 3 - Escolher a tabela e gerar o get e set
+* 4 - copiar e colar
